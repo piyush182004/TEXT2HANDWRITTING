@@ -1,0 +1,15 @@
+# Docker Compose for Handwriting Generator
+version: '3.8'
+
+services:
+  handwriting-generator:
+    build: .
+    container_name: handwriting-generator
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./fonts:/app/fonts
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+    restart: unless-stopped
