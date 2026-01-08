@@ -1,6 +1,6 @@
 # Handwriting Generator
 
-A professional Streamlit application that converts digital text into realistic handwritten output. Perfect for creating natural-looking handwritten documents.
+A professional Streamlit application that converts digital text into realistic handwritten output. Perfect for creating natural-looking handwritten documents.A mini project made for fun for faster assignment work .Use at your own risk.lol
 
 ## Features
 
