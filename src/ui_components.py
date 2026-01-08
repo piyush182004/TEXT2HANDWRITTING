@@ -75,11 +75,12 @@ def render_sidebar_settings(font_manager):
         
         # Ink color
         st.subheader("🎨 Ink Color")
-        ink_preset = st.selectbox("Select ink color:", ["Blue", "Black", "Dark Blue", "Dark Green"])
+        ink_preset = st.selectbox("Select ink color:", ["Blue", "Black", "Dark Blue", "Deep Blue (Realistic)", "Dark Green"])
         ink_colors = {
             "Blue": (0, 0, 255),
             "Black": (0, 0, 0),
             "Dark Blue": (0, 0, 139),
+            "Deep Blue (Realistic)": (0, 51, 153),  # Real pen ink - prints well
             "Dark Green": (0, 100, 0)
         }
         ink_color = ink_colors[ink_preset]

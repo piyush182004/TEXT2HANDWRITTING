@@ -123,7 +123,7 @@ class FontBasedGenerator:
                  margin_right=None,
                  margin_top=None,
                  margin_bottom=None,
-                 ink_color=(0, 0, 139),  # Dark blue ink
+                 ink_color=(0, 51, 153),  # Deep blue ink - realistic pen color
                  add_variation=True,
                  name="",
                  date="",
